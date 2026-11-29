@@ -46,6 +46,20 @@
       "sha256": "811b3eee79608cfc40bbd4c39b44ae711237e2b25aa64ebd81ec183df3f1e8ef"
     },
     {
+      "id": "optiui-neon-cursor",
+      "fileName": "OptiUINeonCursor.honmod",
+      "name": "OptiUI Neon Cursor",
+      "version": "2",
+      "author": "Shifu, circle fixed by T3rm1, revived by Dougletron",
+      "description": "Simple bright cursors, redrawn at high resolution for Heroes of Newerth Reborn. Adjust the size in Options with the cursor size slider.",
+      "category": "Cursors",
+      "abilityKey": "",
+      "icon": "icons/optiui-neon-cursor.png",
+      "screenshot": "screenshots/optiui-neon-cursor.png",
+      "download": "mods/OptiUINeonCursor.honmod",
+      "sha256": "7ae0bdf2733479a8d6c8347895559541c30ed4cbe9992ac5a8a3fb4b16a37d6b"
+    },
+    {
       "id": "astrolabe-range-ring",
       "fileName": "RangeRingAstrolabe.honmod",
       "name": "Astrolabe Range Ring",
