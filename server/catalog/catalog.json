@@ -46,6 +46,20 @@
       "sha256": "811b3eee79608cfc40bbd4c39b44ae711237e2b25aa64ebd81ec183df3f1e8ef"
     },
     {
+      "id": "optiui-neon-cursor",
+      "fileName": "OptiUINeonCursor.honmod",
+      "name": "OptiUI Neon Cursor",
+      "version": "2",
+      "author": "Shifu, circle fixed by T3rm1, revived by Dougletron",
+      "description": "Simple bright cursors, redrawn at high resolution for Heroes of Newerth Reborn. Adjust the size in Options with the cursor size slider.",
+      "category": "Cursors",
+      "abilityKey": "",
+      "icon": "icons/optiui-neon-cursor.png",
+      "screenshot": "screenshots/optiui-neon-cursor.png",
+      "download": "mods/OptiUINeonCursor.honmod",
+      "sha256": "7ae0bdf2733479a8d6c8347895559541c30ed4cbe9992ac5a8a3fb4b16a37d6b"
+    },
+    {
       "id": "astrolabe-range-ring",
       "fileName": "RangeRingAstrolabe.honmod",
       "name": "Astrolabe Range Ring",
@@ -147,43 +161,43 @@
       "id": "custom-cursor-ember",
       "fileName": "RebornCursorEmber.honmod",
       "name": "Custom Cursor Ember",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Doogle",
-      "description": "Replaces the default pointer with a warm gradient arrow. Adjust the size in Options with the cursor size slider.",
+      "description": "Replaces the pointer and targeting cursors with a warm gradient set, with green and red pointers over allies and enemies. Adjust the size in Options with the cursor size slider.",
       "category": "Cursors",
       "abilityKey": "",
       "icon": "icons/custom-cursor-ember.png",
       "screenshot": "screenshots/custom-cursor-ember.png",
       "download": "mods/RebornCursorEmber.honmod",
-      "sha256": "f5fef0ff14f711813ca7f560ecee9740ff46b04693ada916b95c40db05be30d9"
+      "sha256": "784bdc46a615cc497733c72e8e911082eaffe9a05383029c0eb92d135a389866"
     },
     {
       "id": "custom-cursor-frost",
       "fileName": "RebornCursorFrost.honmod",
       "name": "Custom Cursor Frost",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Doogle",
-      "description": "Replaces the default pointer with a blue gradient arrow. Adjust the size in Options with the cursor size slider.",
+      "description": "Replaces the pointer and targeting cursors with a blue gradient set, with green and red pointers over allies and enemies. Adjust the size in Options with the cursor size slider.",
       "category": "Cursors",
       "abilityKey": "",
       "icon": "icons/custom-cursor-frost.png",
       "screenshot": "screenshots/custom-cursor-frost.png",
       "download": "mods/RebornCursorFrost.honmod",
-      "sha256": "5f78e5c0d94f6f415436adca60b5f67ae44e84c3ab73899a48f14fac557797e9"
+      "sha256": "fba03693b0ee311ef120bda3ef5cc5fc178cf043689328553147225681ca68ff"
     },
     {
       "id": "custom-cursor-void",
       "fileName": "RebornCursorVoid.honmod",
       "name": "Custom Cursor Void",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Doogle",
-      "description": "Replaces the default pointer with a violet gradient arrow. Adjust the size in Options with the cursor size slider.",
+      "description": "Replaces the pointer and targeting cursors with a violet gradient set, with green and red pointers over allies and enemies. Adjust the size in Options with the cursor size slider.",
       "category": "Cursors",
       "abilityKey": "",
       "icon": "icons/custom-cursor-void.png",
       "screenshot": "screenshots/custom-cursor-void.png",
       "download": "mods/RebornCursorVoid.honmod",
-      "sha256": "92d8b761f3434fee1e27b53cd9b5ecd1a414ed161e2e6777c509d48377ad031f"
+      "sha256": "329041f243370d078daaa8026d414387d3de093d2cfce785a920cddd721d71b9"
     },
     {
       "id": "rhapsody-melody-range-ring",
