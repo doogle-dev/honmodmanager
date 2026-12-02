@@ -14,6 +14,7 @@ export interface HonmodMetadata {
   abilityKey: string
   updateCheckUrl: string
   updateDownloadUrl: string
+  updateToken: string
 }
 
 interface EditFileOperation {
@@ -129,7 +130,8 @@ export function readHonmodMetadata(honmodPath: string): HonmodMetadata {
       category: readAttribute(modification, 'category', 'Other'),
       abilityKey: readAttribute(modification, 'abilitykey', ''),
       updateCheckUrl: readAttribute(modification, 'updatecheckurl', ''),
-      updateDownloadUrl: readAttribute(modification, 'updatedownloadurl', '')
+      updateDownloadUrl: readAttribute(modification, 'updatedownloadurl', ''),
+      updateToken: readAttribute(modification, 'updatetoken', '')
     }
   } finally {
     reader.close()

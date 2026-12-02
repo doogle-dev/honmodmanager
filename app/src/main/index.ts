@@ -36,6 +36,7 @@ import {
   destroySystemTray
 } from './systemTray'
 import { copyVanillaSettingsToModdedProfile } from './profileSettings'
+import { updateSelfUpdatingHonmods } from './honmodSelfUpdate'
 import { fetchCatalog, resolveCatalogUrl, installCatalogMod } from './catalogClient'
 import { logLine, logsDirectory, translationLogPath } from './managerLogger'
 import { startLogTail, stopLogTail } from './logTail'
@@ -432,7 +433,10 @@ function registerInterProcessHandlers(): void {
     return true
   })
 
-  ipcMain.handle('mods:apply', () => performApplyEnabled())
+  ipcMain.handle('mods:apply', async () => {
+    await updateSelfUpdatingHonmods(listHonmodPaths(), isNewerVersion)
+    return performApplyEnabled()
+  })
 
   ipcMain.handle('mods:unapply', () => {
     const juvioRoot = locateJuvioRoot()
@@ -922,9 +926,10 @@ function launchFlagFromArguments(argumentList: string[]): 'modded' | 'vanilla' |
   return null
 }
 
-function runShortcutLaunch(launchFlag: 'modded' | 'vanilla', quitWhenGameExits: boolean): void {
+async function runShortcutLaunch(launchFlag: 'modded' | 'vanilla', quitWhenGameExits: boolean): Promise<void> {
   try {
     if (launchFlag === 'modded') {
+      await updateSelfUpdatingHonmods(listHonmodPaths(), isNewerVersion)
       performApplyEnabled()
       const gameProcess = performModdedLaunch()
       if (quitWhenGameExits) {
