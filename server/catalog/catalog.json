@@ -21,7 +21,7 @@
       "id": "clean-summon-alt-info",
       "fileName": "CleanSummonAltInfo.honmod",
       "name": "Clean Summon Alt Info",
-      "version": "1.1",
+      "version": "1.2",
       "author": "Doogle",
       "description": "Hides the owner hero icon, the unit name and the dark background from the info panel that appears above summoned units when you hold Alt, like Slither toxin wards and Pharaoh mummies, so they are much less visually cluttered. Affects every summoned pet unit.",
       "category": "Interface",
@@ -29,7 +29,7 @@
       "icon": "icons/clean-summon-alt-info.png",
       "screenshot": "screenshots/clean-summon-alt-info.png",
       "download": "mods/CleanSummonAltInfo.honmod",
-      "sha256": "01cc2b776cd1511a53fb76de9fb6688e7316f015068b2d2dc5414f6771721ad8"
+      "sha256": "498ec905c391fb30a08ddfe0a9e2158c50173ca91c4200cc9091a39d9ab23c40"
     },
     {
       "id": "click-through-top-bar",
