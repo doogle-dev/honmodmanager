@@ -21,7 +21,7 @@
       "id": "clean-summon-alt-info",
       "fileName": "CleanSummonAltInfo.honmod",
       "name": "Clean Summon Alt Info",
-      "version": "1.1",
+      "version": "1.2",
       "author": "Doogle",
       "description": "Hides the owner hero icon, the unit name and the dark background from the info panel that appears above summoned units when you hold Alt, like Slither toxin wards and Pharaoh mummies, so they are much less visually cluttered. Affects every summoned pet unit.",
       "category": "Interface",
@@ -29,13 +29,13 @@
       "icon": "icons/clean-summon-alt-info.png",
       "screenshot": "screenshots/clean-summon-alt-info.png",
       "download": "mods/CleanSummonAltInfo.honmod",
-      "sha256": "01cc2b776cd1511a53fb76de9fb6688e7316f015068b2d2dc5414f6771721ad8"
+      "sha256": "498ec905c391fb30a08ddfe0a9e2158c50173ca91c4200cc9091a39d9ab23c40"
     },
     {
       "id": "click-through-top-bar",
       "fileName": "ClickThroughTopBar.honmod",
       "name": "Click Through Top Bar",
-      "version": "1.2",
+      "version": "1.3",
       "author": "Doogle",
       "description": "Lets right clicks pass through the whole top bar, the hero portraits, the kda numbers, the clock and the creep score, so it stops blocking right click movement near the top of the screen. Left clicks and alt click pings still work like normal.",
       "category": "Interface",
@@ -43,7 +43,7 @@
       "icon": "icons/click-through-top-bar.png",
       "screenshot": "screenshots/click-through-top-bar.png",
       "download": "mods/ClickThroughTopBar.honmod",
-      "sha256": "811b3eee79608cfc40bbd4c39b44ae711237e2b25aa64ebd81ec183df3f1e8ef"
+      "sha256": "006e1b9cc4c6db881442ea4fbd866c39e0fd6911ae3426b76c49e68637e1c16d"
     },
     {
       "id": "optiui-neon-cursor",
