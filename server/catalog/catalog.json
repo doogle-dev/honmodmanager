@@ -46,6 +46,20 @@
       "sha256": "006e1b9cc4c6db881442ea4fbd866c39e0fd6911ae3426b76c49e68637e1c16d"
     },
     {
+      "id": "newbie-helper---jungle-stack-assistant",
+      "fileName": "JungleStackAssistant.honmod",
+      "name": "Newbie Helper - Jungle Stack Assistant",
+      "version": "0.4.0",
+      "author": "MikeLitorys_",
+      "description": "Shows when to pull a jungle camp to stack it: a countdown over each camp on the minimap and a small notice. It never plays for you and never shows camp information.",
+      "category": "Interface",
+      "abilityKey": "",
+      "icon": "",
+      "screenshot": "",
+      "download": "mods/JungleStackAssistant.honmod",
+      "sha256": "bc95d63c17a6ca74164cd5182b2f116316b4f04f1573e80436a274d7068a2304"
+    },
+    {
       "id": "optiui-neon-cursor",
       "fileName": "OptiUINeonCursor.honmod",
       "name": "OptiUI Neon Cursor",
@@ -72,6 +86,20 @@
       "screenshot": "screenshots/astrolabe-range-ring.png",
       "download": "mods/RangeRingAstrolabe.honmod",
       "sha256": "b0cab57f27be84d93526ec3b2dd3e3dd27200c508130c7256848db89053fb3a3"
+    },
+    {
+      "id": "legionnaire-taunt-range-ring",
+      "fileName": "RangeRingLegionnaireTaunt.honmod",
+      "name": "Legionnaire Taunt Range Ring",
+      "version": "1.0",
+      "author": "MikeLitorys_",
+      "description": "Shows the Legionnaire Taunt radius around the hero at all times using the games own cast indicator ring. Works with the default look and the Divine, Executioner and Stalker avatars.",
+      "category": "Range Rings",
+      "abilityKey": "",
+      "icon": "",
+      "screenshot": "",
+      "download": "mods/RangeRingLegionnaireTaunt.honmod",
+      "sha256": "112e265a1fa7695d517863dc8d1182b0b8deac61c6c7d4c3374e3df2a10bf9b8"
     },
     {
       "id": "moon-queen-moon-finale-range-ring",
