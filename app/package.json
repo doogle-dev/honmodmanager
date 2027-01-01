@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "electron-updater": "^6.8.11",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "fzstd": "^0.1.1"
   },
   "devDependencies": {
@@ -21,7 +21,7 @@
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^5.2.0",
     "autoprefixer": "^10.7.1",
-    "electron": "^45.8.1",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "electron-vite": "^5.0.0",
     "lucide-react": "^0.577.0",
